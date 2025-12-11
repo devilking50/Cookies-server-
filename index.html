@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Secure Message Automation - Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1><span class="owner">OWNER</span> PIYUSH KIING</h1>
+      <p class="sub">Secure Message Automation System · Version 3.0</p>
+    </header>
+
+    <section class="stats">
+      <div class="stat" id="messagesSent">0<br><span>MESSAGES SENT</span></div>
+      <div class="stat" id="loopsCompleted">0<br><span>LOOPS COMPLETED</span></div>
+      <div class="stat" id="serverUptime">00:00:00<br><span>SERVER UPTIME</span></div>
+      <div class="stat" id="stopKeyStatus">ACTIVE<br><span>STOP KEY STATUS</span></div>
+    </section>
+
+    <section class="stopkey-card">
+      <h2>SERVER STOP KEY - SAVE THIS KEY!</h2>
+      <div class="key-box" id="stopKey">—</div>
+      <p class="hint">This key is REQUIRED to stop the server. Save it in a secure place!</p>
+
+      <div class="buttons">
+        <button id="copyBtn" class="btn green">Copy Stop Key</button>
+        <button id="goStopBtn" class="btn red">Go to Stop Page</button>
+        <button id="viewKeyBtn" class="btn blue">View Key File</button>
+      </div>
+    </section>
+
+    <section class="automation">
+      <h3>Message Automation Configuration</h3>
+      <div class="controls">
+        <button id="simulateSend" class="btn small">Simulate Send</button>
+        <button id="simulateLoop" class="btn small">Simulate Loop</button>
+      </div>
+    </section>
+
+    <footer>cookie-server demo</footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
